@@ -69,9 +69,10 @@ final class Cgmanifest extends CMSPlugin implements SubscriberInterface
         }
         $sitename      = $this->params->get('sitename', $app->get('sitename'));
         $description = $this->params->get('MetaDesc', $app->get('MetaDesc'));
+        $scope = Uri::root();
         $start = $this->params->get('starturl', '/');
         if ($start == '/') {
-            $start = Uri::root();
+            $start = $scope;
         }
         $display = $this->params->get('display', 'minimal-ui');
         $image = $this->params->get('image192', 'media/plg_system_cgmanifest/images/joomla-150.png');
@@ -80,7 +81,8 @@ final class Cgmanifest extends CMSPlugin implements SubscriberInterface
         $image = $this->params->get('image340', 'media/plg_system_cgmanifest/images/joomla-150.png');
         $explode = explode('#', $image);
         $image340 = $explode[0] ? Uri::root().$explode[0] : $image192;
-
+        $bgcolor = $this->params->get('bgcolor', 'lightgrey');
+        $thcolor = $this->params->get('thcolor', 'lightblue');
         $out = "";
         foreach ($readBuffer as $id => $line) {
             if (strpos($line, '??short??') !== false) {
@@ -98,11 +100,20 @@ final class Cgmanifest extends CMSPlugin implements SubscriberInterface
             if (strpos($line, '??icon340??') !== false) {
                 $line = str_replace('??icon340??', $image340, $line);
             }
+            if (strpos($line, '??scope??') !== false) {
+                $line = str_replace('??scope??', $scope, $line);
+            }
             if (strpos($line, '??start??') !== false) {
                 $line = str_replace('??start??', $start, $line);
             }
             if (strpos($line, '??display??') !== false) {
                 $line = str_replace('??display??', $display, $line);
+            }
+            if (strpos($line, '??bgcolor??') !== false) {
+                $line = str_replace('??bgcolor??', $bgcolor, $line);
+            }
+            if (strpos($line, '??thcolor??') !== false) {
+                $line = str_replace('??thcolor??', $thcolor, $line);
             }
             $out .= $line.PHP_EOL;
         }

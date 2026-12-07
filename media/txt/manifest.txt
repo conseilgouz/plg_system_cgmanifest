@@ -12,6 +12,9 @@
       "sizes": "192x192"
     }
   ],
+  "scope": "??scope??",
   "start_url": "??start??",
-  "display": "??display??"
+  "display": "??display??",
+  "background_color": "??bgcolor??",
+  "theme_color"; "??thcolor??"
 }

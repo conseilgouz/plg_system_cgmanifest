@@ -7,7 +7,7 @@
 	<license>GNU General Public License</license>
 	<authorEmail>pascal.leconte@conseilgouz.com</authorEmail>
 	<authorUrl>www.conseilgouz.com</authorUrl>
-	<version>1.0.1</version>
+	<version>1.0.2</version>
 	<description>CG_MANIFEST_DESC</description>
 	<scriptfile>script.php</scriptfile>
 	<changelogurl>https://raw.githubusercontent.com/conseilgouz/plg_system_cgmanifest/master/cgmanifest_changelog.xml</changelogurl>
@@ -54,6 +54,10 @@
                     label="PLG_SYSTEM_CGMANIFEST_IMAGE192" description="PLG_SYSTEM_CGMANIFEST_IMAGE192_DESC" />
                 <field name="image340" type="media"   directory="images" 
                     label="PLG_SYSTEM_CGMANIFEST_IMAGE340" description="PLG_SYSTEM_CGMANIFEST_IMAGE340_DESC" />
+                <field name="bgcolor" type="color" default="#c6f4f7"
+                    label="PLG_SYSTEM_CGMANIFEST_BGCOLOR" description="PLG_SYSTEM_CGMANIFEST_BGCOLOR_DESC" />
+                <field name="thcolor" type="color" default="#c6f4f7"
+                    label="PLG_SYSTEM_CGMANIFEST_THCOLOR" description="PLG_SYSTEM_CGMANIFEST_THCOLOR_DESC" />
 			</fieldset>
 		</fields>
 	</config>

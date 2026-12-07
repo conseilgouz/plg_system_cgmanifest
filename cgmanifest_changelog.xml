@@ -3,6 +3,18 @@
 		<element>cgmanifest</element>
 		<type>plugin</type>
 		<group>system</group>
+		<version>1.0.2</version>
+        <note>
+            <item>Update : 07/12/2026</item>
+        </note>
+        <addition>
+            <item>ajout des couleurs</item>
+        </addition>
+	</changelog>
+	<changelog>
+		<element>cgmanifest</element>
+		<type>plugin</type>
+		<group>system</group>
 		<version>1.0.1</version>
         <note>
             <item>Update : 07/12/2026</item>
