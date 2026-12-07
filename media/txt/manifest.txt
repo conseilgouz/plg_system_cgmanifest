@@ -1,0 +1,17 @@
+{
+  "short_name": "??short??",
+  "name": "??name?? ",
+  "description": "??description??",
+  "icons": [
+    {
+      "src": "??icon340??",
+      "sizes": "340x340"
+    },
+    {
+      "src": "??icon192??",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": "??start??",
+  "display": "??display??"
+}

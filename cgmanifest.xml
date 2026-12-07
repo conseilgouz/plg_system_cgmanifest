@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+<extension type="plugin" group="system" method="upgrade" version="4.0">
+	<name>System - CG Manifest</name>
+	<author>conseilgouz</author>
+	<creationDate>2026-12-07</creationDate>
+	<copyright>This plugin is released under the GNU/GPL License</copyright>
+	<license>GNU General Public License</license>
+	<authorEmail>pascal.leconte@conseilgouz.com</authorEmail>
+	<authorUrl>www.conseilgouz.com</authorUrl>
+	<version>1.0.0</version>
+	<description>CG_MANIFEST_DESC</description>
+	<scriptfile>script.php</scriptfile>
+	<changelogurl>https://raw.githubusercontent.com/conseilgouz/plg_system_cgmanifest/master/cgmanifest_changelog.xml</changelogurl>
+    <namespace path="src">Conseilgouz\Plugin\System\CGManifest</namespace>
+	<files>
+		<folder plugin="cgmanifest">services</folder>
+        <folder>src</folder>
+		<filename>index.html</filename>
+	</files>
+	<media destination="plg_system_cgmanifest" folder="media">
+		<folder>js</folder>
+		<folder>txt</folder>
+		<folder>json</folder>
+        <folder>images</folder>
+		<filename>index.html</filename>
+	</media>
+    
+	<languages>
+		<language tag="en-GB">language/en-GB/plg_system_cgmanifest.ini</language>
+		<language tag="en-GB">language/en-GB/plg_system_cgmanifest.sys.ini</language>
+		<language tag="fr-FR">language/fr-FR/plg_system_cgmanifest.ini</language>
+		<language tag="fr-FR">language/fr-FR/plg_system_cgmanifest.sys.ini</language>
+	</languages>
+	<config>
+        <fields name="params">
+            <fieldset name="basic" addfieldprefix="">
+                <field name="version" type="ConseilGouz\Library\Field\Version"  margintop="-3em"  extension="cgmanifest" />
+                <field name="short" type="text" default="" 
+                    label="PLG_SYSTEM_CGMANIFEST_SHORT" description="PLG_SYSTEM_CGMANIFEST_SHORT_DESC"/>
+                <field name="sitename" type="text" useglobal="true" default="" 
+                    label="PLG_SYSTEM_CGMANIFEST_NAME" description="PLG_SYSTEM_CGMANIFEST_NAME_DESC"/>
+                <field name="MetaDesc" type="text" useglobal="true" default="" 
+                    label="PLG_SYSTEM_CGMANIFEST_DESCRIPTION" description="PLG_SYSTEM_CGMANIFEST_DESCRIPTION_DESC" />
+                <field name="starturl" type="text" default="/" 
+                    label="PLG_SYSTEM_CGMANIFEST_STARTURL" description="PLG_SYSTEM_CGMANIFEST_STARTURL_DESC" />
+                <field name="display" type="list" default="minimal-ui" 
+                    label="PLG_SYSTEM_CGMANIFEST_DISPLAY" description="PLG_SYSTEM_CGMANIFEST_DISPLAY_DESC">
+                    <option value="minimal-ui">minimal-ui</option>
+                    <option value="standalone">standalone</option>
+                    <option value="fullscreen">fullscreen</option>
+                    <option value="browser">browser</option>
+                </field>
+                <field name="image192" type="media"  directory="images"
+                    label="PLG_SYSTEM_CGMANIFEST_IMAGE192" description="PLG_SYSTEM_CGMANIFEST_IMAGE192_DESC" />
+                <field name="image340" type="media"   directory="images" 
+                    label="PLG_SYSTEM_CGMANIFEST_IMAGE340" description="PLG_SYSTEM_CGMANIFEST_IMAGE340_DESC" />
+			</fieldset>
+		</fields>
+	</config>
+    <updateservers>
+       <server type="extension" priority="1" name="System - CG Manifest">https://raw.githubusercontent.com/conseilgouz/updates_github/master/plg_system_cgmanifest_update.xml</server>
+    </updateservers>
+	
+</extension>

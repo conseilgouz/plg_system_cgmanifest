@@ -1,0 +1,14 @@
+<changelogs>
+	<changelog>
+		<element>cgmanifest</element>
+		<type>plugin</type>
+		<group>system</group>
+		<version>1.0.0</version>
+        <note>
+            <item>Update : 07/12/2026</item>
+        </note>
+         <addition>
+            <item>New plugin : first version</item>
+        </addition>
+	</changelog>
+</changelogs>
