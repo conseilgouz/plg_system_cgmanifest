@@ -2,12 +2,12 @@
 <extension type="plugin" group="system" method="upgrade" version="4.0">
 	<name>System - CG Manifest</name>
 	<author>conseilgouz</author>
-	<creationDate>2026-12-07</creationDate>
+	<creationDate>2026-12-08</creationDate>
 	<copyright>This plugin is released under the GNU/GPL License</copyright>
 	<license>GNU General Public License</license>
 	<authorEmail>pascal.leconte@conseilgouz.com</authorEmail>
 	<authorUrl>www.conseilgouz.com</authorUrl>
-	<version>1.0.3</version>
+	<version>1.0.4</version>
 	<description>CG_MANIFEST_DESC</description>
 	<scriptfile>script.php</scriptfile>
 	<changelogurl>https://raw.githubusercontent.com/conseilgouz/plg_system_cgmanifest/master/cgmanifest_changelog.xml</changelogurl>
@@ -34,7 +34,7 @@
 	<config>
         <fields name="params">
             <fieldset name="basic" addfieldprefix="">
-                <field name="version" type="ConseilGouz\Library\Field\Version"  margintop="-3em"  extension="cgmanifest" />
+                <field name="version" type="ConseilGouz\Library\Field\Version"  margintop="-2em"  extension="cgmanifest" />
                 <field name="short" type="text" default="" 
                     label="PLG_SYSTEM_CGMANIFEST_SHORT" description="PLG_SYSTEM_CGMANIFEST_SHORT_DESC"/>
                 <field name="sitename" type="text" useglobal="true" default="" 
@@ -54,9 +54,9 @@
                     label="PLG_SYSTEM_CGMANIFEST_IMAGE192" description="PLG_SYSTEM_CGMANIFEST_IMAGE192_DESC" />
                 <field name="image340" type="media"   directory="images" 
                     label="PLG_SYSTEM_CGMANIFEST_IMAGE340" description="PLG_SYSTEM_CGMANIFEST_IMAGE340_DESC" />
-                <field name="bgcolor" type="color" default="#c6f4f7"
+                <field name="bgcolor" type="color" default="#f0f0f0"
                     label="PLG_SYSTEM_CGMANIFEST_BGCOLOR" description="PLG_SYSTEM_CGMANIFEST_BGCOLOR_DESC" />
-                <field name="thcolor" type="color" default="#c6f4f7"
+                <field name="thcolor" type="color" default="#f0f0f0"
                     label="PLG_SYSTEM_CGMANIFEST_THCOLOR" description="PLG_SYSTEM_CGMANIFEST_THCOLOR_DESC" />
 			</fieldset>
 		</fields>

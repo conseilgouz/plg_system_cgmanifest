@@ -5,6 +5,19 @@
 		<group>system</group>
 		<version>1.0.3</version>
         <note>
+            <item>Update : 08/12/2026</item>
+        </note>
+        <fix>
+            <item>couleur par défaut à f0f0f0</item>
+            <item>déplacement bouton regénérer</item>
+        </fix>
+	</changelog>
+	<changelog>
+		<element>cgmanifest</element>
+		<type>plugin</type>
+		<group>system</group>
+		<version>1.0.3</version>
+        <note>
             <item>Update : 07/12/2026</item>
         </note>
         <addition>
