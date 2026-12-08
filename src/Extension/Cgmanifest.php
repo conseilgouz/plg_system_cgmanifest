@@ -73,12 +73,15 @@ final class Cgmanifest extends CMSPlugin implements SubscriberInterface
         $start = $this->params->get('starturl', '/');
         if ($start == '/') {
             $start = $scope;
+        } else {
+            $start = trim($start, '/');
+            $start = $scope.$start;
         }
         $display = $this->params->get('display', 'minimal-ui');
-        $image = $this->params->get('image192', 'media/plg_system_cgmanifest/images/joomla-150.png');
+        $image = $this->params->get('image192', 'media/plg_system_cgmanifest/images/joomla-192.png');
         $explode = explode('#', $image);
         $image192 = Uri::root().$explode[0];
-        $image = $this->params->get('image340', 'media/plg_system_cgmanifest/images/joomla-150.png');
+        $image = $this->params->get('image340', 'media/plg_system_cgmanifest/images/joomla-340.png');
         $explode = explode('#', $image);
         $image340 = $explode[0] ? Uri::root().$explode[0] : $image192;
         $bgcolor = $this->params->get('bgcolor', 'lightgrey');
@@ -142,6 +145,13 @@ final class Cgmanifest extends CMSPlugin implements SubscriberInterface
         $file = JPATH_ROOT.'/'.$dir.'manifest.json';
         if (is_file($file)) {
             File::delete($file);
+        }
+        $data = $input->getRaw('data');
+        $params = [];
+        $arr = explode(',', $data);
+        foreach ($arr as $one) {
+            $element = explode('=', $one);
+            $this->params->set($element[0], urldecode($element[1]));
         }
         $this->createManifest();
         echo 'ok';

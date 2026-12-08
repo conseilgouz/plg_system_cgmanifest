@@ -3,13 +3,14 @@
 		<element>cgmanifest</element>
 		<type>plugin</type>
 		<group>system</group>
-		<version>1.0.3</version>
+		<version>1.0.5</version>
         <note>
             <item>Update : 08/12/2026</item>
         </note>
         <fix>
             <item>couleur par défaut à f0f0f0</item>
             <item>déplacement bouton regénérer</item>
+            <item>enregistrement des paramètres sur clic bouton regénérer</item>
         </fix>
 	</changelog>
 	<changelog>
