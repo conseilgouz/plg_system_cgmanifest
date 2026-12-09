@@ -33,6 +33,13 @@ class ImageRule extends FormRule
                 Factory::getApplication()->enqueueMessage(Text::sprintf('PLG_SYSTEM_CGMANIFEST_WRONGEXTENSION', $infos[0]), 'error');
                 return false;
             }
+            $sizes = explode('&', $infos[1]);
+            $width = trim($sizes[0], "width=");
+            $height = trim($sizes[1], "height=");
+            if ($height < 144 || $width < 144) {
+                Factory::getApplication()->enqueueMessage(Text::sprintf('PLG_SYSTEM_CGMANIFEST_TOOSMALL', $width, $height), 'error');
+                return false;
+            }
         }
         return true;
 

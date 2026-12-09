@@ -3,6 +3,18 @@
 		<element>cgmanifest</element>
 		<type>plugin</type>
 		<group>system</group>
+		<version>1.0.7</version>
+        <note>
+            <item>Update : 09/12/2026</item>
+        </note>
+        <fix>
+            <item>Taille mini de l'icône 144x144</item>
+        </fix>
+	</changelog>
+	<changelog>
+		<element>cgmanifest</element>
+		<type>plugin</type>
+		<group>system</group>
 		<version>1.0.6</version>
         <note>
             <item>Update : 09/12/2026</item>
