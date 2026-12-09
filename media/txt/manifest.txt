@@ -4,12 +4,8 @@
   "description": "??description??",
   "icons": [
     {
-      "src": "??icon340??",
-      "sizes": "340x340"
-    },
-    {
-      "src": "??icon192??",
-      "sizes": "192x192"
+      "src": "??icon??",
+      "sizes": "any"
     }
   ],
   "scope": "??scope??",

@@ -78,12 +78,9 @@ final class Cgmanifest extends CMSPlugin implements SubscriberInterface
             $start = $scope.$start;
         }
         $display = $this->params->get('display', 'minimal-ui');
-        $image = $this->params->get('image192', 'media/plg_system_cgmanifest/images/joomla-192.png');
-        $explode = explode('#', $image);
-        $image192 = Uri::root().$explode[0];
-        $image = $this->params->get('image340', 'media/plg_system_cgmanifest/images/joomla-340.png');
-        $explode = explode('#', $image);
-        $image340 = $explode[0] ? Uri::root().$explode[0] : $image192;
+        $icon = $this->params->get('icon', 'media/plg_system_cgmanifest/images/joomla-192.png');
+        $explode = explode('#', $icon);
+        $icon = Uri::root().$explode[0];
         $bgcolor = $this->params->get('bgcolor', 'lightgrey');
         $thcolor = $this->params->get('thcolor', 'lightblue');
         $out = "";
@@ -97,11 +94,8 @@ final class Cgmanifest extends CMSPlugin implements SubscriberInterface
             if (strpos($line, '??description??') !== false) {
                 $line = str_replace('??description??', $description, $line);
             }
-            if (strpos($line, '??icon192??') !== false) {
-                $line = str_replace('??icon192??', $image192, $line);
-            }
-            if (strpos($line, '??icon340??') !== false) {
-                $line = str_replace('??icon340??', $image340, $line);
+            if (strpos($line, '??icon??') !== false) {
+                $line = str_replace('??icon??', $icon, $line);
             }
             if (strpos($line, '??scope??') !== false) {
                 $line = str_replace('??scope??', $scope, $line);

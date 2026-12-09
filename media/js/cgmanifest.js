@@ -9,12 +9,20 @@ document.addEventListener("DOMContentLoaded", function(){
     
     // Destroy button
     recreate = document.querySelector('#cgmanifestrecreate');
+    apply = document.querySelector('#toolbar-apply');
+    save = document.querySelector('#toolbar-save')
     if (!recreate) return; // not defined : ignore
     recreate.addEventListener('click',function() {
         const form = event.target.closest('form');
         if (form) {
             Joomla.submitbutton('plugin.apply', null, true);
         }
+        recreate_manifest();
+    })
+    apply.addEventListener('click',function() {
+        recreate_manifest();
+    })
+    save.addEventListener('click',function() {
         recreate_manifest();
     })
 })    
@@ -31,14 +39,13 @@ function recreate_manifest() {
     let sitename = document.getElementById('jform_params_sitename');
     let MetaDesc = document.getElementById('jform_params_MetaDesc');
     let starturl = document.getElementById('jform_params_starturl');
-    let image192 = document.getElementById('jform_params_image192');
-    let image340 = document.getElementById('jform_params_image340');
+    let icon = document.getElementById('jform_params_icon');
     let bgcolor = document.getElementById('jform_params_bgcolor');
     let thcolor = document.getElementById('jform_params_thcolor');
     let display = document.getElementById('jform_params_display');
     data = 'short='+encodeURIComponent(short.value)+',sitename='+encodeURIComponent(sitename.value)
             +',MetaDesc='+encodeURIComponent(MetaDesc.value)+',starturl='+encodeURIComponent(starturl.value)
-            +',image192='+encodeURIComponent(image192.value)+',image340='+encodeURIComponent(image340.value)
+            +',icon='+encodeURIComponent(icon.value)
             +',bgcolor='+encodeURIComponent(bgcolor.value)+',thcolor='+encodeURIComponent(thcolor.value)
             +',display='+encodeURIComponent(display.value);
 	var url = "?"+csrf+"=1&option=com_ajax&plugin=cgmanifest&task=recreate&format=raw&data="+data;
