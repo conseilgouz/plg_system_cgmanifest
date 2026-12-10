@@ -2,12 +2,12 @@
 <extension type="plugin" group="system" method="upgrade" version="4.0">
 	<name>System - CG Manifest</name>
 	<author>conseilgouz</author>
-	<creationDate>2026-12-09</creationDate>
+	<creationDate>2026-12-10</creationDate>
 	<copyright>This plugin is released under the GNU/GPL License</copyright>
 	<license>GNU General Public License</license>
 	<authorEmail>pascal.leconte@conseilgouz.com</authorEmail>
 	<authorUrl>www.conseilgouz.com</authorUrl>
-	<version>1.0.7</version>
+	<version>1.0.8</version>
 	<description>CG_MANIFEST_DESC</description>
 	<scriptfile>script.php</scriptfile>
 	<changelogurl>https://raw.githubusercontent.com/conseilgouz/plg_system_cgmanifest/master/cgmanifest_changelog.xml</changelogurl>

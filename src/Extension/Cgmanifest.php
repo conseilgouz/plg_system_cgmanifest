@@ -37,7 +37,7 @@ final class Cgmanifest extends CMSPlugin implements SubscriberInterface
     {
         $app = Factory::getApplication();
         $doc = $app->getDocument();
-        if ($app->isClient('administrator')) { // uniquement en front
+        if ($app->isClient('administrator') || $app->isClient('api')) { // uniquement en front
             return;
         }
         $dir = "media/plg_system_cgmanifest/json/";
