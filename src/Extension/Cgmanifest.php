@@ -50,8 +50,10 @@ final class Cgmanifest extends CMSPlugin implements SubscriberInterface
         $href = $dir.'manifest.json';
         //Set array for further attributes
         $attribs = array();
-        $doc->addHeadLink($href, 'manifest', 'rel', $attribs);
-
+        try {
+            $doc->addHeadLink($href, 'manifest', 'rel', $attribs);
+        } catch (\Throwable $e) { // ignore error
+        }
     }
     private function createManifest(): bool
     {

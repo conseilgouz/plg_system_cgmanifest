@@ -3,6 +3,18 @@
 		<element>cgmanifest</element>
 		<type>plugin</type>
 		<group>system</group>
+		<version>1.0.9</version>
+        <note>
+            <item>Update : 10/12/2026</item>
+        </note>
+        <fix>
+            <item>Ignore les erreurs sur addheadlink</item>
+        </fix>
+	</changelog>
+	<changelog>
+		<element>cgmanifest</element>
+		<type>plugin</type>
+		<group>system</group>
 		<version>1.0.8</version>
         <note>
             <item>Update : 10/12/2026</item>
